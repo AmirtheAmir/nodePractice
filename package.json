@@ -1,0 +1,23 @@
+{
+  "name": "nodepractice",
+  "version": "1.0.0",
+  "description": "a practice for nodejs",
+  "homepage": "https://github.com/AmirtheAmir/nodePractice#readme",
+  "bugs": {
+    "url": "https://github.com/AmirtheAmir/nodePractice/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AmirtheAmir/nodePractice.git"
+  },
+  "license": "ISC",
+  "author": "amir",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
