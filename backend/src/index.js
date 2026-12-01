@@ -1,10 +1,13 @@
 import dotenv from "dotenv";
+import path from "path";
+import { fileURLToPath } from "url";
 import connectDB from "./config/database.js";
 import app from "./app.js";
 
+const __dirname = path.dirname(fileURLToPath(import.meta.url));
 
 dotenv.config({
-  path: "../.env",
+  path: path.resolve(__dirname, "../../.env"), // backend/src -> project root/.env
 });
 
 const startServer = async () => {
@@ -23,5 +26,4 @@ const startServer = async () => {
     console.log("MondoDB connection failed", error);
   }
 };
-
 startServer();
