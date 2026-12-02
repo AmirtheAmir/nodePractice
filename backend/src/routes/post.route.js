@@ -1,7 +1,8 @@
 import { Router } from "express";
+import { createPost } from "../controllers/post.controller.js";
 
 const router = Router();
 
-// Post routes will go here, e.g. router.route("/").get(getPosts)
+router.route("/create").post(createPost);
 
 export default router;
